@@ -1,0 +1,16 @@
+{
+  "perfis": [
+    {
+      "id": 1,
+      "nome": "maycom",
+      "idade": 17,
+      "rua": "Rua miguel arcanjo",
+      "bairro": "bateias",
+      "cep": "83648-000 ",
+      "escolaridade": "cursando ensino médio",
+      "escola": "Otalipio pereira de andrade",
+      "curso": "Desenvolvimento de Sistemas",
+      "conclusao": "2026-19"
+    }
+  ]
+}
